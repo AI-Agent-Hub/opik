@@ -308,3 +308,11 @@ There are many ways to contribute to Opik:
 - Upvoting [popular feature requests](https://github.com/comet-ml/opik/issues?q=is%3Aissue+is%3Aopen+label%3A%22enhancement%22) to show your support
 
 To learn more about how to contribute to Opik, please see our [contributing guidelines](CONTRIBUTING.md).
+
+#### AI Agent Marketplace Index And Router | [API Doc](https://www.deepnlp.org/doc/ai_agent_marketplace)
+[![AI Agent Marketplace and Router Badge](https://www.deepnlp.org/api/ai_agent_marketplace/svg?name=comet-ml/opik&badge_type=review)](https://www.deepnlp.org/store/ai-agent/ai-agent/pub-comet-ml/opik)
+
+```
+curl 'https://www.deepnlp.org/api/ai_agent_marketplace/v2?id=comet-ml/opik'
+```
+    
